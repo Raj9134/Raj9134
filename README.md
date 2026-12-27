@@ -1,7 +1,12 @@
-<h1 align="center">Hi, I'm Raj Kumar Mishra 👋</h1>
-<p align="center"><b>Aspiring Backend Developer | Software Developer</b></p>
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Raj%20Kumar%20Mishra&fontSize=48&fontColor=ffffff" width="100%" alt="Raj Kumar Mishra"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer+in+the+making;Node.js+%7C+Express+%7C+PostgreSQL;Building+RailMate;Open+to+opportunities" alt="Aspiring Backend Developer"/>
+
+**Aspiring Backend Developer | Software Developer**
+
+</div>
 
 ### About Me
 
@@ -50,3 +55,5 @@ A backend-focused collaboration and project management platform for teams. **In 
 ---
 
 <p align="center">I'm looking for my first opportunity as a Software Developer or Backend Developer.</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
