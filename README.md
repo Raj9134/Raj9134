@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Raj Kumar Mishra 👋</h1>
+<p align="center"><b>Aspiring Backend Developer | Software Developer</b></p>
 
-<!--
-**Raj9134/Raj9134** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a 2026 Computer Science and Engineering graduate from Chandigarh University who enjoys backend development and building practical applications. I work with C++, JavaScript, Node.js and database technologies, and I'm continuously improving my software development and problem-solving skills.
+
+### Core Skills
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,js,nodejs,express,postgres,mongodb,mysql,git,github,postman" alt="C++, JavaScript, Node.js, Express, PostgreSQL, MongoDB, MySQL, Git, GitHub, Postman"/>
+</p>
+
+| Area | Technologies |
+| --- | --- |
+| Languages | C++, JavaScript, SQL, Python, Java |
+| Backend | Node.js, Express.js, REST APIs, Socket.IO, WebRTC, Multer |
+| Databases | PostgreSQL, MongoDB, Mongoose, MySQL |
+| Authentication | JWT, bcrypt |
+| Tools | Git, GitHub, Postman |
+| Also explored | React, Vite, Next.js (basic), HTML, CSS, Jest, Playwright |
+
+### Featured Project: [RailMate](https://github.com/Raj9134/railmate)
+
+The backend of a railway reservation system inspired by IRCTC. **In development.**
+
+- Train search, seat availability and booking with unique PNR numbers
+- Transactions and `FOR UPDATE` row locking to prevent seat allocation conflicts
+- Automatic release of seats from expired, unpaid bookings
+- Sandbox payments with failure handling and retry
+- JWT authentication, bcrypt password hashing and backend-controlled fares
+
+**Built with:** Node.js, Express.js, PostgreSQL, Helmet
+
+**Planned:** React frontend, AI chatbot, natural-language train search and waiting-list prediction
+
+### Project: NEXUS
+
+A backend-focused collaboration and project management platform for teams. **In active development.**
+
+- Authentication and user management
+- Organizations, projects, tasks, comments and activity tracking
+- Messaging, file uploads and voice messages
+- Call-related functionality
+
+**Built with:** Node.js, Express.js, MongoDB, Mongoose, JWT, bcrypt, Multer, Socket.IO, WebRTC
+
+---
+
+<p align="center">I'm looking for my first opportunity as a Software Developer or Backend Developer.</p>
