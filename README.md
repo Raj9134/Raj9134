@@ -6,6 +6,9 @@
 
 **Aspiring Backend Developer | Software Developer**
 
+<a href="https://www.linkedin.com/in/raj-kumar-mishra-4120b33a2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/raj_9134/"><img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+
 </div>
 
 ### 🕸️ About Me
