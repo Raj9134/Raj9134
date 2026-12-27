@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b11313,50:5c0f2b,100:0b1f66&height=220&section=header&text=Raj%20Kumar%20Mishra&fontSize=48&fontColor=ffffff" width="100%" alt="Raj Kumar Mishra"/>
+<img src="banner.svg" width="100%" alt="Raj Kumar Mishra, Backend Developer in the making"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E23636&center=true&vCenter=true&width=600&lines=Code.+Build.+Repeat.;Debugging+by+night%2C+shipping+by+day;Node.js+%7C+Express+%7C+PostgreSQL;Hustling+for+my+first+developer+role" alt="Aspiring Backend Developer"/>
 
