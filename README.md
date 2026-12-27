@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Raj%20Kumar%20Mishra&fontSize=48&fontColor=ffffff" width="100%" alt="Raj Kumar Mishra"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b11313,50:5c0f2b,100:0b1f66&height=220&section=header&text=Raj%20Kumar%20Mishra&fontSize=48&fontColor=ffffff" width="100%" alt="Raj Kumar Mishra"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer+in+the+making;Node.js+%7C+Express+%7C+PostgreSQL;Building+RailMate;Open+to+opportunities" alt="Aspiring Backend Developer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E23636&center=true&vCenter=true&width=600&lines=Code.+Build.+Repeat.;Debugging+by+night%2C+shipping+by+day;Node.js+%7C+Express+%7C+PostgreSQL;Hustling+for+my+first+developer+role" alt="Aspiring Backend Developer"/>
 
 **Aspiring Backend Developer | Software Developer**
 
 </div>
 
-### About Me
+### 🕸️ About Me
 
 I'm a 2026 Computer Science and Engineering graduate from Chandigarh University who enjoys backend development and building practical applications. I work with C++, JavaScript, Node.js and database technologies, and I'm continuously improving my software development and problem-solving skills.
 
-### Core Skills
+### 🕸️ Core Skills
 
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,js,nodejs,express,postgres,mongodb,mysql,git,github,postman" alt="C++, JavaScript, Node.js, Express, PostgreSQL, MongoDB, MySQL, Git, GitHub, Postman"/>
@@ -27,7 +27,7 @@ I'm a 2026 Computer Science and Engineering graduate from Chandigarh University 
 | Tools | Git, GitHub, Postman |
 | Also explored | React, Vite, Next.js (basic), HTML, CSS, Jest, Playwright |
 
-### Featured Project: [RailMate](https://github.com/Raj9134/railmate)
+### 🕸️ Featured Project: [RailMate](https://github.com/Raj9134/railmate)
 
 The backend of a railway reservation system inspired by IRCTC. **In development.**
 
@@ -41,7 +41,7 @@ The backend of a railway reservation system inspired by IRCTC. **In development.
 
 **Planned:** React frontend, AI chatbot, natural-language train search and waiting-list prediction
 
-### Project: NEXUS
+### 🕸️ Project: NEXUS
 
 A backend-focused collaboration and project management platform for teams. **In active development.**
 
@@ -56,4 +56,4 @@ A backend-focused collaboration and project management platform for teams. **In 
 
 <p align="center">I'm looking for my first opportunity as a Software Developer or Backend Developer.</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f66,100:b11313&height=100&section=footer" width="100%" alt=""/>
