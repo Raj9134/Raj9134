@@ -13,7 +13,11 @@
 
 ### 🕸️ About Me
 
+<img src="side.svg" align="right" width="360" alt="Animated terminal"/>
+
 I'm a 2026 Computer Science and Engineering graduate from Chandigarh University who enjoys backend development and building practical applications. I work with C++, JavaScript, Node.js and database technologies, and I'm continuously improving my software development and problem-solving skills.
+
+<br clear="right"/>
 
 ### 🕸️ Core Skills
 
@@ -54,6 +58,12 @@ A backend-focused collaboration and project management platform for teams. **In 
 - Call-related functionality
 
 **Built with:** Node.js, Express.js, MongoDB, Mongoose, JWT, bcrypt, Multer, Socket.IO, WebRTC
+
+### 🕸️ GitHub Analytics
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=Raj9134&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</div>
 
 ---
 
