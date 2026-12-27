@@ -59,10 +59,12 @@ A backend-focused collaboration and project management platform for teams. **In 
 
 **Built with:** Node.js, Express.js, MongoDB, Mongoose, JWT, bcrypt, Multer, Socket.IO, WebRTC
 
-### 🕸️ GitHub Analytics
+### 🕸️ Coding Analytics
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=Raj9134&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<br/>
+<a href="https://leetcode.com/u/raj_9134/"><img src="https://leetcard.jacoblin.cool/raj_9134?theme=dark&ext=heatmap" alt="LeetCode stats"/></a>
 </div>
 
 ---
